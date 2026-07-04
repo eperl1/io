@@ -1,0 +1,13 @@
+{
+  "name": "tickhosting-auto-renew",
+  "version": "1.0.0",
+  "description": "Automated 24/7 TickHosting renewer script",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "playwright": "^1.44.0"
+  }
+}
