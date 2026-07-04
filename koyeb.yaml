@@ -1,0 +1,6 @@
+config:
+  cloud_provider: koyeb
+  type: web
+  routes:
+    - path: /
+      port: 8080
